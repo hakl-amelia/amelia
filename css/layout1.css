@@ -63,6 +63,10 @@ h1, h2, h3 {
 	font-weight: 800;
 }
 
+h2 {
+	color: #ffbd59;
+}
+
 
 footer {
 	width: 96%;
@@ -95,6 +99,124 @@ td {
 
 th, td {
 	padding: 15px;
+}
+
+
+/* =============================================
+	Form styles (mobile first, cascaded up)
+   =============================================
+*/
+
+form {
+	max-width: 600px;
+	margin: 20px auto;
+	padding: 20px;
+	background-color: #f7dcb3;
+	border: 2px solid #ffbd59;
+	border-radius: 10px;
+	text-align: left; /* Keep labels and fields easy to read */
+	box-sizing: border-box;
+}
+
+fieldset {
+	margin: 0 0 20px 0;
+	padding: 15px;
+	border: 1px solid #426a4e;
+	border-radius: 6px;
+}
+
+legend {
+	padding: 0 8px;
+	font-family: Overpass, "Arial Narrow", Arial, sans-serif;
+	font-weight: 700;
+	color: #426a4e;
+}
+
+label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+	color: #32321a;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+	display: block;
+	width: 100%;
+	margin-bottom: 15px;
+	padding: 10px;
+	font-family: inherit;
+	font-size: 1em; /* 16px minimum prevents zoom on iPhones */
+	color: #32321a;
+	background-color: white;
+	border: 1px solid #426a4e;
+	border-radius: 5px;
+	box-sizing: border-box;
+}
+
+textarea {
+	min-height: 120px;
+	resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 3px solid #ffbd59;
+	border-color: #426a4e;
+}
+
+/* Radio buttons and checkboxes sit inline with their labels */
+input[type="radio"],
+input[type="checkbox"] {
+	margin-right: 8px;
+	accent-color: #426a4e;
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+	display: inline;
+	font-weight: 400;
+}
+
+/* Submit and reset buttons */
+input[type="submit"],
+input[type="reset"],
+button {
+	width: 100%;
+	margin-top: 5px;
+	padding: 12px 20px;
+	font-family: Overpass, "Arial Narrow", Arial, sans-serif;
+	font-size: 1.1em;
+	font-weight: 700;
+	color: #32321a;
+	background-color: #ffbd59;
+	border: 2px solid #426a4e;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover {
+	background-color: #426a4e;
+	color: white;
+}
+
+/* Buttons shrink to fit their text on larger screens */
+@media only screen and (min-width: 481px) {
+	input[type="submit"],
+	input[type="reset"],
+	button {
+		width: auto;
+		margin-right: 10px;
+	}
 }
 
 
